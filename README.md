@@ -81,4 +81,4 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 
 ## License
 
-This project is open source and available under the MIT License.
+No license has been specified for this project yet.
