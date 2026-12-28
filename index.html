@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepoLens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>RepoLens</h1>
+    <p>This tool helps beginners identify which files to read first in a GitHub repository.</p>
+    <form id="repoForm">
+        <label for="repositoryUrl">Enter a public GitHub repository URL:</label>
+        <input type="text" id="repositoryUrl" placeholder="Enter a public GitHub repository 
+URL">
+        <button type="submit" id="analyzeButton">Analyze Repository</button>
+    </form>
+    <div id="loading"></div>
+    <div id="error"></div>
+    <div id="results"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

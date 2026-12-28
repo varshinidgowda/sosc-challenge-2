@@ -1,0 +1,141 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #263248;
+    text-align: center;
+}
+
+h1 {
+    color: #2457a7;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #667085;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+form {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    padding: 28px;
+    margin: 28px auto;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    text-align: left;
+    font-weight: bold;
+    color: #344054;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d0d5dd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #333333;
+    font-size: 15px;
+}
+
+input:focus-visible {
+    outline: 2px solid #3978d4;
+    border-color: #3978d4;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    background-color: #2864bd;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #194b94;
+}
+
+button:focus-visible {
+    outline: 3px solid #8bb8f5;
+    outline-offset: 2px;
+}
+
+#loading {
+    color: #2864bd;
+    font-size: 15px;
+    margin: 20px auto;
+}
+
+#error {
+    color: #d92d20;
+    font-size: 15px;
+    margin: 20px auto;
+}
+
+#results {
+    max-width: 650px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.file-result {
+    background-color: #ffffff;
+    border: 1px solid #e4e7ec;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.file-result h3 {
+    color: #2457a7;
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.file-result p {
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+.file-result a {
+    color: #2864bd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.file-result a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
