@@ -1,3 +1,9 @@
+Note: This file contains the available Ollama/Qwen development conversation for RepoLens.
+The earliest project-planning portion was not retained, so the transcript begins partway through development.
+The recovered prompts, responses, mistakes and corrections are preserved below.
+
+
+
 // Example usage
 const url = " https://github.com/user/repository/";
 const isUrlValid = validateGitHubUrl(url);
